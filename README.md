@@ -143,30 +143,6 @@ y permite regenerar solo el firmware sin rehacer el diseño.
 
 ---
 
-## Compilar el ejecutable
-
-```bat
-build_exe.bat
-```
-
-Genera `dist\ESP32Studio\ESP32Studio.exe`. Para llevarlo a otro equipo hay que copiar
-**toda la carpeta** `dist\ESP32Studio` (Streamlit necesita sus archivos de datos).
-
----
-
-## Problemas frecuentes
-
-| Síntoma | Causa / solución |
-|---------|------------------|
-| "El sistema no puede encontrar la ruta especificada" | Los `.bat` tienen saltos de línea LF. Copia los originales (deben ser CRLF) o ejecuta `run.bat` desde el Símbolo del sistema |
-| Dice que no hay Python pero sí está instalado | No está en el PATH. Usa `py run.bat`; si `py` no existe, reinstala marcando "Add python.exe to PATH" |
-| "Gemini rechazó la API key" | Clave incompleta o desactivada. Cópiala de nuevo, sin espacios |
-| "Se agotó la cuota" | Límite gratuito por minuto. Espera 1-2 min o usa `gemini-2.5-flash-lite` |
-| "La respuesta quedó truncada" | Proyecto demasiado grande: reduce el alcance o usa `gemini-2.5-pro` |
-| La app abre en blanco | Otro proceso ocupa el puerto 8501: `streamlit run app.py --server.port 8502` |
-| El esquemático no se ve | Descarga el SVG desde la misma pestaña y ábrelo en el navegador |
-
----
 
 ## Aviso
 
